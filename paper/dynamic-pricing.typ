@@ -43,7 +43,7 @@
   #v(0.9em)
   #text(size: 11pt)[Tomás Ravalli#super[\*]]\
   #text(size: 9pt)[Product Data Scientist · #link("mailto:hello@0trm.dev")[hello\@0trm.dev]]\
-  #text(size: 9pt)[October 2026 · working paper, not peer reviewed]
+  #text(size: 9pt)[October 2026 · case study]
   #v(1.2em)
   #block(width: 88%)[
     #set par(justify: true)
